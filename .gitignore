@@ -1,0 +1,25 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+
+# Local credentials and private keys
+.env
+.env.*
+!.env.example
+.aws/
+.ssh/
+.codex/
+.secrets/
+secrets/
+secrets.json
+credentials.json
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Local data and generated reports
+*.duckdb*
+data/
+artifacts/
