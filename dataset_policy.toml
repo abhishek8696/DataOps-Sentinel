@@ -1,0 +1,3 @@
+# For a header-only CSV, "high" pauses publication and "standard" allows it.
+[criticality]
+payments = "high"
